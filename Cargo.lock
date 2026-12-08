@@ -507,7 +507,7 @@ dependencies = [
 
 [[package]]
 name = "meerkly"
-version = "1.3.1"
+version = "1.3.2"
 dependencies = [
  "anyhow",
  "clap",
@@ -528,9 +528,9 @@ dependencies = [
 
 [[package]]
 name = "meerkly-protocol"
-version = "1.2.0"
+version = "1.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0e153bfb5cad8ac198a77d2a4751b5f9f1691f9fcbf53ae470703dbb40844305"
+checksum = "1bfd9ac07a2ceb405b748301bc386d538913b6e7a705c99349086aabfc2be43b"
 dependencies = [
  "serde",
  "serde_json",
@@ -540,9 +540,9 @@ dependencies = [
 
 [[package]]
 name = "meerkly-sdk"
-version = "1.2.0"
+version = "1.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9e99bf12cc75b8ee4711745b05a36453f7e242996b469421ea027bdba8353cb2"
+checksum = "96e535335336f5c38c75895bd3876631bedfc08acd06de0fc94108ff2983af1c"
 dependencies = [
  "anyhow",
  "meerkly-protocol",
